@@ -98,6 +98,7 @@ The outputs of both designs are also wired to the 7-segment display of the demo 
 3. Set `ui[5]` = 0 to stop the oscillator and let the counter count.
 4. Wait for the counting to end, then read the 3-bit count on `uo[7:5]` (`uo[5]` is the LSB).
 5. Repeat from step 2 to get more samples.
+6. Change `ui[7:6]` to try the other ring sizes.
 
 ### Collecting random data
 
