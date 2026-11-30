@@ -22,7 +22,7 @@ The two designs share no input or output pins, so they can run at the same time:
 | | Design A | Design B |
 |---|---|---|
 | Entropy source | Sampled ring oscillators | 2-edge collapse ring oscillator |
-| Inputs | `ui[0:2]` and `clk` | `ui[5:7]` and `clk` |
+| Inputs | `ui[0:2]` and `clk` | `ui[5:7]`|
 | Outputs | `uo[0:3]` | `uo[5:7]` |
 
 ### Design A: sampled ring oscillators
